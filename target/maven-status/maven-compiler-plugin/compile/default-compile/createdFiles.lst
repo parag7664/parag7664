@@ -1,0 +1,8 @@
+com\favourite\places\controller\FavouritePlacesController.class
+com\favourite\places\model\Place.class
+com\favourite\places\rowmapper\PlacesMapper.class
+com\favourite\places\dao\UserFavouritePlacesDao.class
+com\favourite\places\daoImpl\UserFavouritePlacesDaoImpl.class
+com\favourite\places\model\UserFavouritePlaces.class
+com\favourite\places\serviceImpl\UserFavouritePlacesServiceImpl.class
+com\favourite\places\service\UserFavouritePlacesService.class
